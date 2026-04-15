@@ -1,0 +1,16 @@
+# Private or local-only content
+private/
+drafts/
+secrets/
+
+# Environment and cache
+.env
+.env.*
+__pycache__/
+.ipynb_checkpoints/
+
+# Local outputs and bulky artifacts
+data/
+outputs/
+tmp/
+
