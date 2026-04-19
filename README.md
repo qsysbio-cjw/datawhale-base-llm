@@ -20,6 +20,8 @@ It contains:
 ## Navigation
 
 - [Study Roadmap](notes/00-roadmap.md)
+- [From NLP to Transformer](notes/03-from-nlp-to-transformer.md)
+- [NLP Books and Study Strategy](notes/04-nlp-books-and-study-strategy.md)
 - [Week 1 Reflection](reflections/README.md)
 - [Weekly Reports](weekly_reports/README.md)
 - [Code Experiments](code/README.md)
@@ -28,4 +30,3 @@ It contains:
 
 This repo is intended for public sharing.
 Private drafts and sensitive content stay under `private/` and are not synced.
-

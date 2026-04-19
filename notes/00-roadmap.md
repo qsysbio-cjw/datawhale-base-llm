@@ -12,3 +12,10 @@ Planned sections:
 6. RLHF
 7. Deployment and quantization
 
+Current concrete notes:
+
+- `01-ai-landscape-overview.md`
+- `02-ai4science-ecosystem-overview.md`
+- `03-from-nlp-to-transformer.md`
+- `04-nlp-books-and-study-strategy.md`
+- `task01-attention-transformer.md`
