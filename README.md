@@ -22,6 +22,8 @@ It contains:
 - [Study Roadmap](notes/00-roadmap.md)
 - [From NLP to Transformer](notes/03-from-nlp-to-transformer.md)
 - [NLP Books and Study Strategy](notes/04-nlp-books-and-study-strategy.md)
+- [Task02 Notes: Pretrained Models](notes/task02-pretrained-models.md)
+- [Task03 Notes: Deep Dive into LLM Architecture](notes/task03-llm-architecture.md)
 - [Week 1 Reflection](reflections/README.md)
 - [Weekly Reports](weekly_reports/README.md)
 - [Code Experiments](code/README.md)

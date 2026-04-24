@@ -19,3 +19,5 @@ Current concrete notes:
 - `03-from-nlp-to-transformer.md`
 - `04-nlp-books-and-study-strategy.md`
 - `task01-attention-transformer.md`
+- `task02-pretrained-models.md`
+- `task03-llm-architecture.md`
