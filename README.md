@@ -24,6 +24,7 @@ It contains:
 - [NLP Books and Study Strategy](notes/04-nlp-books-and-study-strategy.md)
 - [Task02 Notes: Pretrained Models](notes/task02-pretrained-models.md)
 - [Task03 Notes: Deep Dive into LLM Architecture](notes/task03-llm-architecture.md)
+- [Task04 Notes: Parameter-Efficient Fine-Tuning](notes/task04-peft-and-lora.md)
 - [Week 1 Reflection](reflections/README.md)
 - [Weekly Reports](weekly_reports/README.md)
 - [Code Experiments](code/README.md)

@@ -21,3 +21,4 @@ Current concrete notes:
 - `task01-attention-transformer.md`
 - `task02-pretrained-models.md`
 - `task03-llm-architecture.md`
+- `task04-peft-and-lora.md`
